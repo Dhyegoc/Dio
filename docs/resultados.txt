@@ -1,0 +1,9 @@
+test_aviso (test_laboratorio.TestLaboratorio.test_aviso) ... ok
+test_cifra (test_laboratorio.TestLaboratorio.test_cifra) ... ok
+test_eventos (test_laboratorio.TestLaboratorio.test_eventos) ... ok
+test_recuperacao (test_laboratorio.TestLaboratorio.test_recuperacao) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.004s
+
+OK
